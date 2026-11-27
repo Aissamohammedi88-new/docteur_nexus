@@ -1,0 +1,8 @@
+name: audit-complet
+description: Audit read-only du disque puis rapport — sans aucune modification
+steps:
+  - tool: disk_audit
+    args: {}
+  - tool: report
+    args: {}
+on_error: stop

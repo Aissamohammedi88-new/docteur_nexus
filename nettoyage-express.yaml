@@ -1,0 +1,13 @@
+name: nettoyage-express
+description: Purge légère et sûre — journal systemd et cache APT uniquement
+steps:
+  - tool: disk_audit
+    args: {}
+  - tool: disk_clean
+    args:
+      targets: [journal, apt]
+      confirm: false
+      auto: false
+  - tool: report
+    args: {}
+on_error: continue

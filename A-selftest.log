@@ -1,0 +1,30 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+╔═══════════════════════════════════════════════════════════════╗
+║  DOCTEUR-IA  ▸  OPS-AGENT  ▸  cerveau Phi (PyTorch) + secours ║
+║  surveillance disque · nettoyage · workflows · sticky · bench ║
+║  politique : administration de MON poste uniquement,          ║
+║  aucun outil d'attaque, liste noire impérative                ║
+╚═══════════════════════════════════════════════════════════════╝
+[OK]   imports torch + transformers                                 1.6s  torch 2.15.0+cpu · transformers 5.23.0
+[OK]   dossiers de données écrivables                               0.0s  DD_HOME écrivable : /home/z/my-project/test-home
+[OK]   safety : liste noire (8 commandes)                           0.0s  8 commandes dangereuses refusées
+[OK]   safety : liste blanche + pipes interdits                     0.0s  df accepté, pipe et binaires hors liste refusés
+[OK]   outil disk_audit réel                                        0.0s  occupation 31 %, 2 zones mesurées
+[OK]   outil shell réel (df -h /)                                   0.0s  df -h / exécuté via l'outil shell
+[OK]   outil sticky_audit réel                                      0.0s  /tmp=0o1777, /var/tmp=0o1777, /dev/shm=0o1777
+[OK]   outil bench réel (dd 8 Mo)                                   0.0s  écriture 2.4 Mo/s · lecture 6.1 Mo/s
+[OK]   workflow embarqué valide                                     0.0s  « audit-complet » : 2 étapes validées
+[OK]   workflows invalides refusés                                  0.0s  outil inconnu + argument inconnu détectés
+[OK]   prompt → workflow (parseur local)                            0.0s  moteur parseur-local → étapes ['disk_audit', 'disk_clean', 'report'], nettoyage léger [journal, apt]
+[OK]   prompt sans outil reconnu → refusé                           0.0s  prompt sans outil reconnu → workflow refusé
+  [1/2] disk_audit {}
+  [2/2] report {}
+[OK]   exécution réelle d'un workflow                               0.0s  2 étapes exécutées, JSON écrit
+[OK]   daemon : un cycle réel                                       0.0s  status.json écrit, occupation 31 %
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights: 100%|██████████| 341/341 [00:00<00:00, 9048.71it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[OK]   cerveau répond (Phi si chargeable)                          93.5s  moteur=phi-pytorch {'modele': 'microsoft/phi-1_5', 'dtype': 'float16', 'secondes': 19.3} · réponse: « je ne comprend pas qu'on peut être déjà présent par les mots et le texte que vou… »
+
+SELFTEST : 15/15 OK

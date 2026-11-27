@@ -1,0 +1,29 @@
+TEST RUNTIME #1 — 2026-11-20 12:01:06
+DD_HOME=/home/z/my-project/test-home  DD_SEUIL=95  DD_MAX_NEW_TOKENS=96
+               total        used        free      shared  buff/cache   available
+Mem:           4.1Gi       968Mi       545Mi        52Ki       2.8Gi       3.1Gi
+c-6b000edb-140d72b5-8d250a862070-rootfs  9.9G  5.3G  4.1G  57% /
+py_compile: OK
+bash -n: OK
+code retour selftest: 0
+selftest: 0/0 vérifications OK
+fichiers de capture dans /home/z/my-project/tests-run1 :
+total 68
+drwxr-xr-x 2 z z 4096 Nov 20 12:01 .
+drwxr-xr-x 1 z z 4096 Nov 20 12:01 ..
+-rw-r--r-- 1 z z  479 Nov 20 12:01 00-environnement.log
+-rw-r--r-- 1 z z 2821 Nov 20 12:01 01-selftest.log
+-rw-r--r-- 1 z z 1703 Nov 20 12:01 02-chat-local.log
+-rw-r--r-- 1 z z  258 Nov 20 12:01 03-agent-audit.log
+-rw-r--r-- 1 z z  296 Nov 20 12:01 04-agent-writers.log
+-rw-r--r-- 1 z z 1158 Nov 20 12:01 05-agent-sticky.log
+-rw-r--r-- 1 z z  372 Nov 20 12:01 06-workflow-liste.log
+-rw-r--r-- 1 z z  759 Nov 20 12:01 07-prompt-workflow.log
+-rw-r--r-- 1 z z  242 Nov 20 12:01 08-run-sentinelle.log
+-rw-r--r-- 1 z z  334 Nov 20 12:01 09-run-nettoyage.log
+-rw-r--r-- 1 z z  108 Nov 20 12:01 10-daemon-cycle.log
+-rw-r--r-- 1 z z  642 Nov 20 12:01 11-daemon-vivant.log
+-rw-r--r-- 1 z z    0 Nov 20 12:01 11-daemon-vivant.stdout
+-rw-r--r-- 1 z z  497 Nov 20 12:01 12-safety.log
+-rw-r--r-- 1 z z   27 Nov 20 12:01 compile.log
+TEST RUNTIME #1 TERMINÉ — 2026-11-20 12:01:44

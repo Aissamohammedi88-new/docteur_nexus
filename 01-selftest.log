@@ -1,0 +1,27 @@
+
+╔═══════════════════════════════════════════════════════════════╗
+║  DOCTEUR-IA  ▸  OPS-AGENT  ▸  cerveau Phi (PyTorch) + secours ║
+║  surveillance disque · nettoyage · workflows · sticky · bench ║
+║  politique : administration de MON poste uniquement,          ║
+║  aucun outil d'attaque, liste noire impérative                ║
+╚═══════════════════════════════════════════════════════════════╝
+[92m[OK]  [0m imports torch + transformers                                 2.7s  torch 2.15.0+cpu · transformers 5.23.0
+[92m[OK]  [0m dossiers de données écrivables                               0.0s  DD_HOME écrivable : /home/z/my-project/test-home
+[92m[OK]  [0m safety : liste noire (8 commandes)                           0.0s  8 commandes dangereuses refusées
+[92m[OK]  [0m safety : liste blanche + pipes interdits                     0.0s  df accepté, pipe et binaires hors liste refusés
+[92m[OK]  [0m outil disk_audit réel                                        0.1s  occupation 58 %, 2 zones mesurées
+[92m[OK]  [0m outil shell réel (df -h /)                                   0.0s  df -h / exécuté via l'outil shell
+[92m[OK]  [0m outil sticky_audit réel                                      0.0s  /tmp=0o1777, /var/tmp=0o1777, /dev/shm=0o1777
+[92m[OK]  [0m outil bench réel (dd 8 Mo)                                   0.0s  écriture 2.6 Mo/s · lecture 8.1 Mo/s
+[92m[OK]  [0m workflow embarqué valide                                     0.0s  « audit-complet » : 2 étapes validées
+[92m[OK]  [0m workflows invalides refusés                                  0.0s  outil inconnu + argument inconnu détectés
+[92m[OK]  [0m prompt → workflow (parseur local)                            0.0s  moteur parseur-local → étapes ['disk_audit', 'disk_clean', 'report'], nettoyage léger [journal, apt]
+[92m[OK]  [0m prompt sans outil reconnu → refusé                           0.0s  prompt sans outil reconnu → workflow refusé
+  [1/2] disk_audit {}
+  [2/2] report {}
+[92m[OK]  [0m exécution réelle d'un workflow                               0.0s  2 étapes exécutées, JSON écrit
+[92m[OK]  [0m daemon : un cycle réel                                       0.0s  status.json écrit, occupation 58 %
+[92m[OK]  [0m cerveau répond (Phi si chargeable)                           0.3s  moteur=local-secours {'intent': 'audit'} · réponse: « Je lance un audit : usage de / (df), Timeshift, journal systemd, cache APT, cach… »
+
+[92mSELFTEST : 15/15 OK[0m
+code retour selftest: 0

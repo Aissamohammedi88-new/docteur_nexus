@@ -1,0 +1,19 @@
+[94mintent→outil : sticky_audit[0m
+  [94moutil=sticky_audit[0m  (0.0 s)
+    [92m/tmp       mode 0o1777[0m
+    [92m/var/tmp   mode 0o1777[0m
+    [92m/dev/shm   mode 0o1777[0m
+    ⚠ modifiable par tous : /tmp/uv-setuptools-5a5889aeb8922149.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-81b0abf6b774f158.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-e1168d848ae4f1e9.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-a7a5af811ef6a1e5.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-2e793152d35ce796.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-7be9f062575e01db.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-bbcedf826b893d00.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-2f28e0b07989e4ac.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-9238470fcfd7a46d.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-0879aff15a885138.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-fde2eacf9b1faf3a.lock
+    ⚠ modifiable par tous : /tmp/uv-a2d774cd48ae2e64.lock
+    ⚠ modifiable par tous : /tmp/uv-1c83b73deef05048.lock
+    ⚠ modifiable par tous : /tmp/uv-setuptools-1c37b67c7870ee66.lock

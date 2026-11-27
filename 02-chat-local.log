@@ -1,0 +1,22 @@
+
+╔═══════════════════════════════════════════════════════════════╗
+║  DOCTEUR-IA  ▸  OPS-AGENT  ▸  cerveau Phi (PyTorch) + secours ║
+║  surveillance disque · nettoyage · workflows · sticky · bench ║
+║  politique : administration de MON poste uniquement,          ║
+║  aucun outil d'attaque, liste noire impérative                ║
+╚═══════════════════════════════════════════════════════════════╝
+[93mmoteur : local-secours (phi indisponible : DD_BRAIN=local (modèle désactivé))[0m
+
+[94m[scripté] ▸ pourquoi mon disque se remplit tout seul ?[0m
+
+[92mdocteur ▸[0m Je lance un audit : usage de / (df), Timeshift, journal systemd, cache APT, caches utilisateur, corbeille, fichiers fantômes (supprimés mais ouverts), plus gros dossiers. Commande : « docteur-ia agent "analyse le disque" ». Sur Mint, 80 % du disque qui se remplit tout seul = Timeshift + journal.
+État mesuré : disque à 58 %, dernier nettoyage jamais
+  [93m[moteur=local-secours | {"intent": "audit"}][0m
+
+[94m[scripté] ▸ comment tu vérifies le sticky bit ?[0m
+
+[92mdocteur ▸[0m Sur Mint, /tmp, /var/tmp et /dev/shm doivent être en 1777 (le 't' du sticky bit empêche chacun d'effacer les fichiers des autres). Je vérifie et propose la correction : « docteur-ia agent "vérifie le sticky bit" ».
+État mesuré : disque à 58 %, dernier nettoyage jamais
+  [93m[moteur=local-secours | {"intent": "sticky"}][0m
+
+tu ▸ 

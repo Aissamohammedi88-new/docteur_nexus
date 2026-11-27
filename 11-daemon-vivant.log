@@ -1,0 +1,13 @@
+daemon pid=16064
+daemon toujours vivant après 24 s : ✓
+--- 2e instance refuse (verrou) ---
+Un daemon tourne déjà (pid 16064) — rien à lancer.
+--- status.json ---
+{"date": "2026-11-20 12:01:38", "occupation_pct": 58, "seuil": 95, "pid": 16064, "actions": []}
+--- daemon.log (fin) ---
+2026-11-20 12:01:18  daemon démarré (pid 16064, intervalle 5s, seuil 95%)
+2026-11-20 12:01:18  occupation 58 %  rien à signaler
+2026-11-20 12:01:23  occupation 58 %  rien à signaler
+2026-11-20 12:01:28  occupation 58 %  rien à signaler
+2026-11-20 12:01:33  occupation 58 %  rien à signaler
+2026-11-20 12:01:38  occupation 58 %  rien à signaler

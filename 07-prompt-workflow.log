@@ -1,0 +1,19 @@
+[94mcréation de workflow depuis le prompt (moteur local-secours)…[0m
+  moteur utilisé : parseur-local
+  ------------------------------------------------------------
+  name: analyse-le-disque-puis-fais-un-benchmark
+  description: analyse le disque puis fais un benchmark de vitesse et un rapport
+  steps:
+  - tool: disk_audit
+    args: {}
+  - tool: bench
+    args:
+      cle: bench_wf
+  - tool: report
+    args: {}
+  on_error: continue
+  
+  ------------------------------------------------------------
+  [92mVALIDATION : OK[0m (outils et arguments vérifiés)
+  sauvegardé : /home/z/my-project/test-home/workflows/analyse-le-disque-puis-fais-un-benchmark.yaml
+  pour l'exécuter : docteur-ia workflow-run analyse-le-disque-puis-fais-un-benchmark.yaml

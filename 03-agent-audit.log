@@ -1,0 +1,6 @@
+[94mintent→outil : disk_audit[0m
+  [94moutil=disk_audit[0m  (0.0 s)
+  occupation : 58 %
+    - journal_systemd             0 o  (borné à 100 Mo par le nettoyage)
+    - cache_apt                   0 o  (apt-get clean)
+    - /home/z/my-project  2.6 Gio

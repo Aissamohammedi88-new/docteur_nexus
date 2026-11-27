@@ -1,0 +1,4 @@
+[94mworkflow : sentinelle  (/home/z/my-project/download/docteur-ia/workflows/sentinelle.yaml)[0m
+  [1/2] top_writers {"minutes": 1}
+  [2/2] report {}
+  ✓ terminé — rapport : /home/z/my-project/test-home/runs/sentinelle-1795176078.json

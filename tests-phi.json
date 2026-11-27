@@ -1,0 +1,17 @@
+{
+  "ram_disponible_mib": 3171,
+  "resultats": [
+    {
+      "modele": "microsoft/phi-1_5",
+      "dtype": "float16",
+      "params_milliards": 1.42,
+      "torch": "2.15.0+cpu",
+      "chargement_s": 68.8,
+      "generation_s": 9.5,
+      "tokens_generes": 24,
+      "prompt": "A recipe for making bread:",
+      "sortie": "\n\nIngredients:\n- 2 cups of flour\n- 1 teaspoon of salt\n- 1 tablespoon of sugar\n-",
+      "ok": true
+    }
+  ]
+}

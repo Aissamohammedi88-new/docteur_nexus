@@ -1,0 +1,9 @@
+name: sentinelle
+description: Qui écrit sur le disque en ce moment, puis rapport — pour attraper le coupable
+steps:
+  - tool: top_writers
+    args:
+      minutes: 1
+  - tool: report
+    args: {}
+on_error: continue

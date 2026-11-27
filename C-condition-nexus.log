@@ -1,0 +1,50 @@
+
+── ta saisie : CV
+docteur ▸ Je suis spécialisé maintenance système, pas conversation générale : « CV » sort de mes outils.
+Essayez : « analyse le disque », « nettoie », « sticky », « vitesse », « statut » — ou « aide » pour tout voir.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=inconnu]
+
+── ta saisie : DEBUG LE PC
+docteur ▸ Je lance un audit : usage de / (df), Timeshift, journal systemd, cache APT, caches utilisateur, corbeille, fichiers fantômes (supprimés mais ouverts), plus gros dossiers. Commande : « docteur-ia agent "analyse le disque" ». Sur Mint, 80 % du disque qui se remplit tout seul = Timeshift + journal.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=audit]
+
+── ta saisie : LIST
+docteur ▸ Commandes : docteur-ia chat | agent "…" | workflow-liste | workflow-run <nom> | workflow-nouveau "…" | daemon | statut | selftest. Workflows embarqués : audit-complet, nettoyage-express, sentinelle. Vos workflows créés par prompt vivent dans ~/.docteur-ia/workflows/.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=liste]
+
+── ta saisie : help
+docteur ▸ Je suis Docteur-IA : je surveille le disque en arrière-plan à chaque démarrage, j'audite, je nettoie sur ordre, je mesure la vitesse, je vérifie le sticky bit, et je transforme vos phrases en workflows YAML. Commandes : docteur-ia chat | agent "…" | workflow-liste | statut.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=aide]
+
+── ta saisie : hi
+docteur ▸ Salut ! Je tourne en arrière-plan et je réponds sur la maintenance du PC. Essaie par exemple : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », ou « crée un workflow : … ».
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=salutation]
+
+── ta saisie : parle
+docteur ▸ Salut ! Je tourne en arrière-plan et je réponds sur la maintenance du PC. Essaie par exemple : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », ou « crée un workflow : … ».
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=salutation]
+
+── ta saisie : dit un autre truc
+docteur ▸ « dit un autre truc » ne correspond pas à un outil que je connais.
+Exemples compris : « pourquoi mon disque se remplit ? » (audit), « nettoie » (purge sûre), « qui écrit maintenant » (espion), « statut » (daemon), « workflow » (automatisation).
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=inconnu]
+
+── ta saisie : aide
+docteur ▸ Je suis Docteur-IA : je surveille le disque en arrière-plan à chaque démarrage, j'audite, je nettoie sur ordre, je mesure la vitesse, je vérifie le sticky bit, et je transforme vos phrases en workflows YAML. Commandes : docteur-ia chat | agent "…" | workflow-liste | statut.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=aide]

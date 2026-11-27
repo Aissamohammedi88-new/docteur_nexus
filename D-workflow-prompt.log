@@ -1,0 +1,26 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights: 100%|██████████| 341/341 [00:00<00:00, 12547.77it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+création de workflow depuis le prompt (moteur phi-pytorch)…
+  moteur utilisé : parseur-local
+  ------------------------------------------------------------
+  name: audit-puis-nettoyage-l-ger-et-rapport
+  description: audit puis nettoyage léger et rapport
+  steps:
+  - tool: disk_audit
+    args: {}
+  - tool: disk_clean
+    args:
+      targets:
+      - journal
+      - apt
+      confirm: true
+      auto: false
+  - tool: report
+    args: {}
+  on_error: continue
+  
+  ------------------------------------------------------------
+  VALIDATION : OK (outils et arguments vérifiés)
+  sauvegardé : /home/z/my-project/test-home/workflows/audit-puis-nettoyage-l-ger-et-rapport.yaml
+  pour l'exécuter : docteur-ia workflow-run audit-puis-nettoyage-l-ger-et-rapport.yaml

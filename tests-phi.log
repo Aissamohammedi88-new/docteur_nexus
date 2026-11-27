@@ -1,0 +1,19 @@
+RAM disponible : 3171 MiB
+
+=== ESSAI : microsoft/phi-1_5 [float16] (besoin estimé 1350 MiB) ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/341 [00:00<?, ?it/s]Loading weights: 100%|██████████| 341/341 [00:00<00:00, 8940.56it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CodeGenTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+SUCCÈS : {
+  "modele": "microsoft/phi-1_5",
+  "dtype": "float16",
+  "params_milliards": 1.42,
+  "torch": "2.15.0+cpu",
+  "chargement_s": 68.8,
+  "generation_s": 9.5,
+  "tokens_generes": 24,
+  "prompt": "A recipe for making bread:",
+  "sortie": "\n\nIngredients:\n- 2 cups of flour\n- 1 teaspoon of salt\n- 1 tablespoon of sugar\n-",
+  "ok": true
+}

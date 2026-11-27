@@ -1,0 +1,151 @@
+
+════════ A. selftest complet (non-régression : 15 vérifications) ════════
+[OK]   cerveau répond (Phi si chargeable)                          93.5s  moteur=phi-pytorch {'modele': 'microsoft/phi-1_5', 'dtype': 'float16', 'secondes': 19.3} · réponse: « je ne comprend pas qu'on peut être déjà présent par les mots et le texte que vou… »
+
+SELFTEST : 15/15 OK
+
+════════ B. chat moteur local — EXACTS messages tapés sur ta machine (nexus) ════════
+
+╔═══════════════════════════════════════════════════════════════╗
+║  DOCTEUR-IA  ▸  OPS-AGENT  ▸  cerveau Phi (PyTorch) + secours ║
+║  surveillance disque · nettoyage · workflows · sticky · bench ║
+║  politique : administration de MON poste uniquement,          ║
+║  aucun outil d'attaque, liste noire impérative                ║
+╚═══════════════════════════════════════════════════════════════╝
+moteur : local-secours (phi indisponible : DD_BRAIN=local (modèle désactivé))
+→ ce moteur répond aux demandes de maintenance par mots-clés : « analyse le disque », « nettoie », « qui écrit maintenant », « sticky », « vitesse », « statut », « liste », « aide ».
+
+[scripté] ▸ CV
+
+docteur ▸ Je n'ai pas reconnu « CV » comme une demande de maintenance.
+Ce que je comprends : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », « liste », « crée un workflow : … ».
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (DD_BRAIN=local (modèle désactivé)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "inconnu"}]
+
+[scripté] ▸ DEBUG LE PC
+
+docteur ▸ Je lance un audit : usage de / (df), Timeshift, journal systemd, cache APT, caches utilisateur, corbeille, fichiers fantômes (supprimés mais ouverts), plus gros dossiers. Commande : « docteur-ia agent "analyse le disque" ». Sur Mint, 80 % du disque qui se remplit tout seul = Timeshift + journal.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "audit"}]
+
+[scripté] ▸ LIST
+
+docteur ▸ Commandes : docteur-ia chat | agent "…" | workflow-liste | workflow-run <nom> | workflow-nouveau "…" | daemon | statut | selftest. Workflows embarqués : audit-complet, nettoyage-express, sentinelle. Vos workflows créés par prompt vivent dans ~/.docteur-ia/workflows/.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "liste"}]
+
+[scripté] ▸ help
+
+docteur ▸ Je suis Docteur-IA : je surveille le disque en arrière-plan à chaque démarrage, j'audite, je nettoie sur ordre, je mesure la vitesse, je vérifie le sticky bit, et je transforme vos phrases en workflows YAML. Commandes : docteur-ia chat | agent "…" | workflow-liste | statut.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (DD_BRAIN=local (modèle désactivé)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "aide"}]
+
+[scripté] ▸ hi
+
+docteur ▸ Salut ! Je tourne en arrière-plan et je réponds sur la maintenance du PC. Essaie par exemple : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », ou « crée un workflow : … ».
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "salutation"}]
+
+[scripté] ▸ parle
+
+docteur ▸ Salut ! Je tourne en arrière-plan et je réponds sur la maintenance du PC. Essaie par exemple : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », ou « crée un workflow : … ».
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "salutation"}]
+
+[scripté] ▸ dit un autre truc
+
+docteur ▸ « dit un autre truc » ne correspond pas à un outil que je connais.
+Exemples compris : « pourquoi mon disque se remplit ? » (audit), « nettoie » (purge sûre), « qui écrit maintenant » (espion), « statut » (daemon), « workflow » (automatisation).
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (DD_BRAIN=local (modèle désactivé)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "inconnu"}]
+
+[scripté] ▸ aide
+
+docteur ▸ Je suis Docteur-IA : je surveille le disque en arrière-plan à chaque démarrage, j'audite, je nettoie sur ordre, je mesure la vitesse, je vérifie le sticky bit, et je transforme vos phrases en workflows YAML. Commandes : docteur-ia chat | agent "…" | workflow-liste | statut.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (DD_BRAIN=local (modèle désactivé)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "aide"}]
+
+[scripté] ▸ pourquoi mon disque se remplit tout seul ?
+
+docteur ▸ Je lance un audit : usage de / (df), Timeshift, journal systemd, cache APT, caches utilisateur, corbeille, fichiers fantômes (supprimés mais ouverts), plus gros dossiers. Commande : « docteur-ia agent "analyse le disque" ». Sur Mint, 80 % du disque qui se remplit tout seul = Timeshift + journal.
+État mesuré : disque à 58 %, dernier nettoyage 2026-11-20 12:07
+  [moteur=local-secours | {"intent": "audit"}]
+
+tu ▸ 
+════════ C. reproduction EXACTE de ta condition : raison_phi = RAM 2297 MiB ════════
+
+── ta saisie : CV
+docteur ▸ Je suis spécialisé maintenance système, pas conversation générale : « CV » sort de mes outils.
+Essayez : « analyse le disque », « nettoie », « sticky », « vitesse », « statut » — ou « aide » pour tout voir.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=inconnu]
+
+── ta saisie : DEBUG LE PC
+docteur ▸ Je lance un audit : usage de / (df), Timeshift, journal systemd, cache APT, caches utilisateur, corbeille, fichiers fantômes (supprimés mais ouverts), plus gros dossiers. Commande : « docteur-ia agent "analyse le disque" ». Sur Mint, 80 % du disque qui se remplit tout seul = Timeshift + journal.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=audit]
+
+── ta saisie : LIST
+docteur ▸ Commandes : docteur-ia chat | agent "…" | workflow-liste | workflow-run <nom> | workflow-nouveau "…" | daemon | statut | selftest. Workflows embarqués : audit-complet, nettoyage-express, sentinelle. Vos workflows créés par prompt vivent dans ~/.docteur-ia/workflows/.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=liste]
+
+── ta saisie : help
+docteur ▸ Je suis Docteur-IA : je surveille le disque en arrière-plan à chaque démarrage, j'audite, je nettoie sur ordre, je mesure la vitesse, je vérifie le sticky bit, et je transforme vos phrases en workflows YAML. Commandes : docteur-ia chat | agent "…" | workflow-liste | statut.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=aide]
+
+── ta saisie : hi
+docteur ▸ Salut ! Je tourne en arrière-plan et je réponds sur la maintenance du PC. Essaie par exemple : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », ou « crée un workflow : … ».
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=salutation]
+
+── ta saisie : parle
+docteur ▸ Salut ! Je tourne en arrière-plan et je réponds sur la maintenance du PC. Essaie par exemple : « analyse le disque », « nettoie », « qui écrit maintenant », « vérifie le sticky bit », « mesure la vitesse », « statut », ou « crée un workflow : … ».
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=salutation]
+
+── ta saisie : dit un autre truc
+docteur ▸ « dit un autre truc » ne correspond pas à un outil que je connais.
+Exemples compris : « pourquoi mon disque se remplit ? » (audit), « nettoie » (purge sûre), « qui écrit maintenant » (espion), « statut » (daemon), « workflow » (automatisation).
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=inconnu]
+
+── ta saisie : aide
+docteur ▸ Je suis Docteur-IA : je surveille le disque en arrière-plan à chaque démarrage, j'audite, je nettoie sur ordre, je mesure la vitesse, je vérifie le sticky bit, et je transforme vos phrases en workflows YAML. Commandes : docteur-ia chat | agent "…" | workflow-liste | statut.
+
+Note : la conversation libre exige le cerveau Phi, non chargé ici (microsoft/phi-1_5 [float32] : RAM insuffisante (2297 MiB dispo)). Libère ~3 Go de RAM (ferme les applications) et relance : il se chargera tout seul. Ce moteur local suffit pour toutes les actions de maintenance.
+État mesuré : disque à 67 %, dernier nettoyage jamais
+  [intent=aide]
+
+════════ D. workflow par prompt (celui que tu as créé sur ta machine) ════════
+création de workflow depuis le prompt (moteur phi-pytorch)…
+  moteur utilisé : parseur-local
+  name: audit-puis-nettoyage-l-ger-et-rapport
+  - tool: disk_audit
+  - tool: disk_clean
+  - tool: report
+  VALIDATION : OK (outils et arguments vérifiés)
+  sauvegardé : /home/z/my-project/test-home/workflows/audit-puis-nettoyage-l-ger-et-rapport.yaml
+
+════════ E. bilan ════════
+run #1 terminé — 2026-11-20 15:49:01
+00-debut.log
+A-selftest.log
+B-chat-messages-user.log
+C-condition-nexus.log
+D-workflow-prompt.log

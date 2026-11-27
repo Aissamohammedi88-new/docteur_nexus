@@ -1,0 +1,5 @@
+[94mworkflow : nettoyage-express  (/home/z/my-project/download/docteur-ia/workflows/nettoyage-express.yaml)[0m
+  [1/3] disk_audit {}
+  [2/3] disk_clean {"targets": ["journal", "apt"], "confirm": false, "auto": false}
+  [3/3] report {}
+  ✓ terminé — rapport : /home/z/my-project/test-home/runs/nettoyage-express-1795176078.json
